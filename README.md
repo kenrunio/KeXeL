@@ -54,7 +54,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io), certific
 - Build: `cargo build --release -p kexel --bin kexel`. Set `CARGO_TARGET_DIR` to build somewhere other than `target/`.
 - Test: `cargo test --workspace`. `node --experimental-websocket tools/drive_window.mjs <program> <folder>` drives the real window.
 - Compare with Excel: `python tools/ask_excel.py` (answers), `python tools/excel_speed.py arith balance ...` (speed), against `cargo run --release -p gpu --example speed`.
-- Releasing: raise `version` in `crates/app/Cargo.toml` and `crates/app/tauri.conf.json` together, build the install file, and attach it to a GitHub release tagged `v<version>`. The weekly check (`src/update.rs`, `ui/update.js`) offers whatever the latest release holds.
+- Releasing: raise `version` in `crates/app/Cargo.toml` and `crates/app/tauri.conf.json` together, run the Build installer workflow on GitHub (so the program carries no path from anyone's computer), and attach the install file it makes to a GitHub release tagged `v<version>`. The weekly check (`src/update.rs`, `ui/update.js`) offers whatever the latest release holds.
 - Page only, in a browser: `cargo run -p kexel --example dev`, then http://localhost:8791.
 
 Files: `.xlsx`, `.xls` (Excel 97 to 2003) and `.csv` open and save; `.pdf` saves. In `.xlsx`, charts Excel has are real Excel charts and the rest go in as pictures. `.xls` opens with its charts, but saving as `.xls` cannot keep charts, mini charts, LET and LAMBDA formulas or { } instructions; the program says so first.
