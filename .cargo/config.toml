@@ -1,0 +1,3 @@
+# The program uses instructions every processor since about 2013 has (AVX2).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-cpu=x86-64-v3"]

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>KeXeL</title><meta name="viewport" content="width=device-width"><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="top">
+  <div id="title" data-tauri-drag-region><div id="quick" role="toolbar" aria-label="Quick access"></div><h1 id="name" data-tauri-drag-region>Book1 - KeXeL</h1>
+    <div id="win"><button data-w="min" aria-label="Minimise">&#x2013;</button><button data-w="max" aria-label="Maximise">&#x25A1;</button><button data-w="close" aria-label="Close">&#x2715;</button></div></div>
+  <button id="orb" aria-label="File menu" aria-haspopup="menu" title="File"><img src="logo.png" width="28" height="28" alt=""></button>
+  <nav id="tabs" role="tablist" aria-label="Ribbon"></nav>
+</header>
+<section id="ribbon" role="tabpanel"></section>
+<section id="fbar"><input id="where" aria-label="Name box" spellcheck="false" autocomplete="off"><button id="no" title="Cancel (Esc)" aria-label="Cancel" hidden>&#x2715;</button><button id="yes" title="Enter" aria-label="Enter" hidden>&#x2713;</button><button id="fx" title="Insert function (Shift+F3)" aria-label="Insert function"><i>f</i>x</button><textarea id="bar" rows="1" aria-label="Formula bar" spellcheck="false"></textarea></section>
+<main id="mid"><div id="sheet"><canvas id="cv"></canvas><textarea id="ed" rows="1" aria-label="Cell" spellcheck="false" autocomplete="off"></textarea><div id="tip" role="tooltip" hidden></div><div id="vs" class="sb"><i></i></div><div id="hs" class="sb"><i></i></div><ul id="ac" role="listbox" hidden></ul><div id="hint" hidden></div></div>
+  <aside id="cpane" class="side" aria-label="Chart settings" hidden></aside><aside id="pane" class="side" aria-label="Ask AI" hidden></aside><aside id="tpane" class="side" aria-label="Comments" hidden></aside></main>
+<footer><div id="sheets"><div id="nav"><button data-n="first" aria-label="First sheet">&#x23EE;</button><button data-n="prev" aria-label="Previous sheet">&#x25C0;</button><button data-n="next" aria-label="Next sheet">&#x25B6;</button><button data-n="last" aria-label="Last sheet">&#x23ED;</button></div><div id="stabs" role="tablist" aria-label="Sheets"></div><button id="add" title="Insert sheet (Shift+F11)" aria-label="Insert sheet">+</button></div>
+  <div id="status"><span id="mode">Ready</span><span id="note" role="status"></span><span id="sums"></span><span id="zoom"><button data-z="-10" aria-label="Zoom out">&#x2212;</button><input id="zr" type="range" min="25" max="300" step="5" value="100" aria-label="Zoom"><button data-z="10" aria-label="Zoom in">+</button><button id="zp" title="Back to 100%">100%</button></span></div></footer>
+<div id="say" class="hid" aria-live="polite"></div><div id="print"></div>
+<script src="rc.js"></script><script src="charts.js"></script><script src="grid.js"></script><script src="app.js"></script><script src="excel.js"></script><script src="pastein.js"></script><script src="print.js"></script><script src="update.js"></script><script src="chartui.js"></script><script src="icons.js"></script><script src="ribbon.js"></script><script src="pagesetup.js"></script><script src="outline.js"></script><script src="filters.js"></script><script src="comments.js"></script><script src="choices.js"></script><script src="tables.js"></script><script src="history.js"></script><script src="web.js"></script><script src="prefs.js"></script><script src="keys.js"></script>
+</body></html>

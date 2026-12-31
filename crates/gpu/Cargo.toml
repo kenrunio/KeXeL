@@ -1,0 +1,9 @@
+[package]
+name = "gpu"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+engine = { path = "../engine" }
+wgpu = { version = "31", default-features = false, features = ["vulkan", "wgsl"] }
+pollster = "0.4"
+bytemuck = "1"

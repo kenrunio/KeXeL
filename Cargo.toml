@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["crates/engine", "crates/gpu", "crates/files", "crates/app"]
+[profile.release]
+opt-level = 3
+debug = 1
+[profile.dev]
+opt-level = 1
+debug = 0
+[profile.dev.package."*"]
+opt-level = 2
