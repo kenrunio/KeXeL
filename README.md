@@ -35,6 +35,17 @@ AI instructions, which go through the Claude or Codex program on your computer.
 KeXeL is an independent project. It is not made by, affiliated with or endorsed by Microsoft or Google. Excel is
 a trademark of Microsoft; Google Sheets is a trademark of Google. Licence: [MIT](LICENSE).
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by
+[SignPath Foundation](https://signpath.org). (Applied for; until it is granted the installer is not signed.)
+
+- The installer is built on GitHub from the code in this repository, by the
+  [Build installer](https://github.com/kenrunio/KeXeL/actions/workflows/build.yml) workflow.
+- Committers, reviewers and approvers: [kenrunio](https://github.com/kenrunio), the project's owner.
+- Privacy: see "Newer versions" and "What goes on the web" above. Apart from the weekly question to GitHub about the latest
+  release, which can be switched off, the program transfers nothing unless the user asks.
+
 ## For developers
 
 - Tools: [Rust](https://rustup.rs) (stable, MSVC), and Node.js for the installer. Some comparison scripts in `tools/` need Python and a copy of Excel.
